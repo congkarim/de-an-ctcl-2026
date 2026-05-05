@@ -1,0 +1,4 @@
+interface:
+  display_name: "Đề án CTCL Đông Anh"
+  short_description: "Soạn đề án CTCL theo mẫu Đông Anh"
+  default_prompt: "Use $de-an-ctcl-dong-anh to soạn một đề án cải tiến chất lượng từ chủ đề ban đầu."
